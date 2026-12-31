@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 278464,
-    "path": "\\\\?\\C:\\github\\poiesis\\brisbane-convention-exhibition-centre\\dist\\brisbane-convention-exhibition-centre.10d",
+    "path": "\\/?/<workspace>/poiesis\\brisbane-convention-exhibition-centre/dist\\brisbane-convention-exhibition-centre.10d",
     "sha256": "f73f8f65c4964a621535eb7a1fac40b53e8bcb351122359fe4428bad3407b214"
   },
   "textures": {
