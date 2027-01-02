@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 911744,
-    "path": "\\\\?\\C:\\github\\poiesis\\brisbane-convention-exhibition-centre\\dist\\brisbane-convention-exhibition-centre.10d",
+    "path": "brisbane-convention-exhibition-centre/dist/brisbane-convention-exhibition-centre.10d",
     "sha256": "df0a7f79ccbec613ad82ea2ac54032140e2cfe284a1a39197fca32fa4a3b56a8"
   },
   "textures": {
     "asset_key": "outputs/brisbane-convention-exhibition-centre.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\brisbane-convention-exhibition-centre\\dist\\brisbane-convention-exhibition-centre.hmc",
+    "hmc_path": "brisbane-convention-exhibition-centre/dist/brisbane-convention-exhibition-centre.hmc",
     "hmc_sha256": "0e461fe2010ec71839117b56786db8a81c63eb9403b1f7218fb8798834f8a4ee",
     "requested": 0,
     "resident": 0
